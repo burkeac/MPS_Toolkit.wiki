@@ -1,1 +1,1 @@
-(C) Copyright 2020 Adam Burke
+(C) Copyright 2020 the MPS_Toolkit Developers
