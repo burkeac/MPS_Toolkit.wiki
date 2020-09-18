@@ -21,3 +21,6 @@ The series of commands are listed below:<br/>
 `$ cmake ..`<br/>
 `$ make`<br/>
 
+# Compiled Objects
+Within the build directory, two subdirectories will be created. The "apps" directory contains executable binaries that can be run from the command line. The libs directory contains the compiled C++ library in addition to the optional Python module. For more information regarding the Python module, click here (insert hyper link)
+
