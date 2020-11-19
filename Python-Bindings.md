@@ -4,7 +4,7 @@ The python bindings are generated automatically, but can be disabled using the C
 NOTE: After the python module is built, you will have to add it to you Python path or link it in another way.
 
 # Example Usage
-```
+```python
 import py_mpsToolkit as MPS
 print( MPS.VERSION() )
 ```
@@ -15,14 +15,14 @@ All code related to generating the python bindings exists in the /libSrc/PythonB
 The file /PythonBindings/PythonBindings.cpp acts as the top level file in generating the bindings. Each module should have a corresponding header file in the form of <module name>_PyBindings.hpp (such as /PythonBindings/Color_PyBindings.hpp. This file will define a function containing all of the pybind11 definitions for the bindings in that module.
 
 Example: 
-```
+```c++
 void TransferFunctions(py::module &m){
     m.def("Linear_2_PQ", 
           &MPS::Linear_2_PQ, 
           "Converts code values between a linear encoding and the 'PQ' encoding",
           py::arg("input")
           );
-    ... other definitions ...
+    // ... other definitions ...
 }
 ```
 
